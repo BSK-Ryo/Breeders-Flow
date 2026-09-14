@@ -72,75 +72,100 @@ description: "LINEでかんたん更新。ポータルサイトに頼らない�
     </section>
 
     <!-- 2. Problems / Pain Points Section -->
-    <section class="py-20 bg-slate-50 relative overflow-hidden">
+    <!-- SP・タブレット: HTMLのカードを縦積み / PC(xl以上): 背景画像のカード枠に合わせてテキストを%配置 -->
+    <section class="relative overflow-hidden bg-[#fdfdfc] pb-44 pt-16 [container-type:inline-size] sm:pb-56 sm:pt-20 xl:aspect-[1485/1059] xl:p-0">
+        <img src="/image/worries-bg.jpg" alt="" width="1485" height="1059" loading="lazy" class="absolute inset-0 hidden h-full w-full xl:block">
+        <img src="/image/worries-puppy.jpg" alt="" loading="lazy" class="pointer-events-none absolute bottom-0 left-0 h-40 w-auto sm:h-52 xl:hidden">
+        <img src="/image/worries-kitten.jpg" alt="" loading="lazy" class="pointer-events-none absolute bottom-0 right-0 h-52 w-auto sm:h-64 xl:hidden">
+
         <div class="container mx-auto px-4 md:px-6">
-            <div class="text-center mb-12 fade-in">
-                <h2 class="text-3xl md:text-4xl font-bold mb-6 text-slate-900">
-                    <span class="block text-lg md:text-xl text-teal-600 font-bold mb-2 tracking-widest">BREEDER'S WORRIES</span>
-                    こんなお悩み、ありませんか？
+            <div class="relative z-10 mb-10 text-center fade-in xl:absolute xl:inset-x-0 xl:top-[8.4%] xl:mb-0">
+                <p class="mb-3 flex items-center justify-center gap-4 font-serif-jp text-xs tracking-[0.3em] text-[#6e8a6b] sm:text-sm xl:sr-only">
+                    <span class="h-px w-10 bg-current"></span>BREEDER'S WORRIES<span class="h-px w-10 bg-current"></span>
+                </p>
+                <h2 class="break-keep font-serif-jp text-[1.75rem] font-bold leading-snug text-[#1f2733] sm:text-4xl xl:text-[3.9cqw] xl:leading-[1.3]">
+                    こんな<wbr><span class="text-[#486b4c]">お悩み</span>、<wbr>ありませんか？
                 </h2>
-                <p class="text-slate-600">
-                    頑張っているのに成果が出ない——それは<strong class="text-slate-800">自分のHPがない</strong>ことが原因かもしれません。
+                <p class="mt-4 text-sm leading-relaxed tracking-wide text-[#3a4048] sm:text-base xl:mt-[1.6cqw] xl:text-[max(14px,1.2cqw)]">
+                    頑張っているのに成果が出ない——それは<strong class="font-bold text-[#1f2733]">自分のHPがない</strong>ことが原因かもしれません。
                 </p>
             </div>
 
-            <div class="grid md:grid-cols-2 gap-4 max-w-4xl mx-auto fade-in">
-                <div class="flex items-start gap-4 bg-white p-5 rounded-xl border border-slate-100">
-                    <div class="flex-shrink-0 w-10 h-10 bg-red-50 rounded-full flex items-center justify-center">
-                        <i class="fa-solid fa-scale-balanced text-red-400"></i>
+            <ul class="mx-auto grid max-w-5xl gap-4 sm:grid-cols-2 lg:grid-cols-6 xl:block xl:max-w-none">
+                <li class="relative rounded-2xl border border-[#ebe8e3] bg-white p-5 shadow-[0_2px_12px_rgba(0,0,0,0.04)] fade-in sm:p-6 lg:col-span-2 xl:absolute xl:left-[13.47%] xl:top-[25.68%] xl:flex xl:h-[30.59%] xl:w-[23.97%] xl:flex-col xl:justify-center xl:rounded-none xl:border-0 xl:bg-transparent xl:px-[2cqw] xl:pb-[1cqw] xl:pt-[2.4cqw] xl:shadow-none">
+                    <span class="mb-3 inline-block border-b border-current pb-1 font-serif-jp text-lg leading-none text-[#6e8a6b] xl:hidden" aria-hidden="true">01</span>
+                    <div class="flex items-center gap-4 xl:flex-col xl:gap-[1.1cqw]">
+                        <span class="relative inline-flex shrink-0 text-[2rem] leading-none text-[#303c48] xl:text-[3.6cqw]" aria-hidden="true">
+                            <i class="fa-regular fa-file-lines"></i>
+                            <span class="absolute -bottom-[0.3em] -right-[0.7em] flex h-[1.7em] w-[1.7em] items-center justify-center rounded-full bg-[#6e8a6b] text-[0.34em] text-white ring-2 ring-white"><i class="fa-solid fa-check"></i></span>
+                        </span>
+                        <h3 class="break-keep font-serif-jp text-lg font-bold leading-snug text-[#1f2733] xl:text-center xl:text-[max(15px,1.4cqw)]">法改正で<wbr>1頭の重みが<wbr>増した</h3>
                     </div>
-                    <div>
-                        <h3 class="font-bold text-slate-800 mb-1">法改正で1頭の重みが増した</h3>
-                        <p class="text-sm text-slate-500">頭数制限・繁殖回数上限で、1頭あたりの利益確保がこれまで以上に重要に。</p>
+                    <p class="mt-3 text-sm leading-relaxed text-[#6b7079] xl:mt-[1.1cqw] xl:text-[max(12px,0.95cqw)]">頭数制限・繁殖回数上限で、1頭あたりの利益確保がこれまで以上に重要に。</p>
+                </li>
+                <li class="relative rounded-2xl border border-[#ebe8e3] bg-white p-5 shadow-[0_2px_12px_rgba(0,0,0,0.04)] fade-in fade-in-delay-1 sm:p-6 lg:col-span-2 xl:absolute xl:left-[38.05%] xl:top-[25.68%] xl:flex xl:h-[30.59%] xl:w-[24.04%] xl:flex-col xl:justify-center xl:rounded-none xl:border-0 xl:bg-transparent xl:px-[2cqw] xl:pb-[1cqw] xl:pt-[2.4cqw] xl:shadow-none">
+                    <span class="mb-3 inline-block border-b border-current pb-1 font-serif-jp text-lg leading-none text-[#6e8a6b] xl:hidden" aria-hidden="true">02</span>
+                    <div class="flex items-center gap-4 xl:flex-col xl:gap-[1.1cqw]">
+                        <span class="relative inline-flex shrink-0 text-[2rem] leading-none text-[#303c48] xl:text-[3.6cqw]" aria-hidden="true">
+                            <i class="fa-solid fa-coins"></i>
+                            <span class="absolute -bottom-[0.3em] -right-[0.7em] flex h-[1.7em] w-[1.7em] items-center justify-center rounded-full bg-[#6e8a6b] text-[0.34em] text-white ring-2 ring-white"><i class="fa-solid fa-yen-sign"></i></span>
+                        </span>
+                        <h3 class="break-keep font-serif-jp text-lg font-bold leading-snug text-[#1f2733] xl:text-center xl:text-[max(15px,1.4cqw)]">ポータルの<wbr>手数料が<wbr>利益を圧迫</h3>
                     </div>
-                </div>
-                <div class="flex items-start gap-4 bg-white p-5 rounded-xl border border-slate-100">
-                    <div class="flex-shrink-0 w-10 h-10 bg-red-50 rounded-full flex items-center justify-center">
-                        <i class="fa-solid fa-coins text-red-400"></i>
+                    <p class="mt-3 text-sm leading-relaxed text-[#6b7079] xl:mt-[1.1cqw] xl:text-[max(12px,0.95cqw)]">掲載料や成約手数料で、せっかくの売上が目減りしていませんか？</p>
+                </li>
+                <li class="relative rounded-2xl border border-[#ebe8e3] bg-white p-5 shadow-[0_2px_12px_rgba(0,0,0,0.04)] fade-in fade-in-delay-2 sm:p-6 lg:col-span-2 xl:absolute xl:left-[62.76%] xl:top-[25.68%] xl:flex xl:h-[30.59%] xl:w-[24.04%] xl:flex-col xl:justify-center xl:rounded-none xl:border-0 xl:bg-transparent xl:px-[2cqw] xl:pb-[1cqw] xl:pt-[2.4cqw] xl:shadow-none">
+                    <span class="mb-3 inline-block border-b border-current pb-1 font-serif-jp text-lg leading-none text-[#6e8a6b] xl:hidden" aria-hidden="true">03</span>
+                    <div class="flex items-center gap-4 xl:flex-col xl:gap-[1.1cqw]">
+                        <span class="relative inline-flex shrink-0 text-[2rem] leading-none text-[#303c48] xl:text-[3.6cqw]" aria-hidden="true">
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+                            <span class="absolute -right-[1.1em] -top-[0.3em] flex h-[1.7em] w-[1.7em] items-center justify-center rounded-full bg-[#6e8a6b] text-[0.34em] text-white ring-2 ring-white"><i class="fa-brands fa-line"></i></span>
+                        </span>
+                        <h3 class="break-keep font-serif-jp text-lg font-bold leading-snug text-[#1f2733] xl:text-center xl:text-[max(15px,1.4cqw)]">SNSで認知は<wbr>あるのに<wbr>受け皿がない</h3>
                     </div>
-                    <div>
-                        <h3 class="font-bold text-slate-800 mb-1">ポータルの手数料が利益を圧迫</h3>
-                        <p class="text-sm text-slate-500">掲載料や成約手数料で、せっかくの売上が目減りしていませんか？</p>
+                    <p class="mt-3 text-sm leading-relaxed text-[#6b7079] xl:mt-[1.1cqw] xl:text-[max(12px,0.95cqw)]">フォロワーは増えても、信頼できる問い合わせ先がポータルしかない。</p>
+                </li>
+                <li class="relative rounded-2xl border border-[#ebe8e3] bg-white p-5 shadow-[0_2px_12px_rgba(0,0,0,0.04)] fade-in fade-in-delay-1 sm:p-6 lg:col-span-3 xl:absolute xl:left-[13.4%] xl:top-[57.22%] xl:flex xl:h-[21.15%] xl:w-[36.97%] xl:flex-col xl:justify-center xl:rounded-none xl:border-0 xl:bg-transparent xl:py-[1cqw] xl:pl-[5.4cqw] xl:pr-[2cqw] xl:shadow-none">
+                    <span class="mb-3 inline-block border-b border-current pb-1 font-serif-jp text-lg leading-none text-[#6e8a6b] xl:hidden" aria-hidden="true">04</span>
+                    <div class="flex items-center gap-4 xl:gap-[2cqw]">
+                        <span class="relative inline-flex shrink-0 text-[2rem] leading-none text-[#303c48] xl:text-[4.2cqw]" aria-hidden="true">
+                            <i class="fa-solid fa-hand-holding"></i>
+                            <i class="fa-solid fa-heart absolute left-1/2 top-[-0.1em] -translate-x-1/2 text-[0.5em] text-[#6e8a6b]"></i>
+                        </span>
+                        <h3 class="break-keep font-serif-jp text-lg font-bold leading-snug text-[#1f2733] xl:text-[max(15px,1.4cqw)]">こだわりや想いが<wbr>伝わらない</h3>
                     </div>
-                </div>
-                <div class="flex items-start gap-4 bg-white p-5 rounded-xl border border-slate-100">
-                    <div class="flex-shrink-0 w-10 h-10 bg-red-50 rounded-full flex items-center justify-center">
-                        <i class="fa-solid fa-mobile-screen text-red-400"></i>
+                    <p class="mt-3 text-sm leading-relaxed text-[#6b7079] xl:mt-[1.2cqw] xl:text-[max(12px,0.95cqw)]">ポータルでは横並び表示。飼育環境や健康管理のこだわりが埋もれてしまう。</p>
+                </li>
+                <li class="relative rounded-2xl border border-[#ebe8e3] bg-white p-5 shadow-[0_2px_12px_rgba(0,0,0,0.04)] fade-in fade-in-delay-2 sm:col-span-2 sm:p-6 lg:col-span-3 xl:absolute xl:left-[51.04%] xl:top-[57.22%] xl:flex xl:h-[21.15%] xl:w-[35.76%] xl:flex-col xl:justify-center xl:rounded-none xl:border-0 xl:bg-transparent xl:py-[1cqw] xl:pl-[5.4cqw] xl:pr-[2cqw] xl:shadow-none">
+                    <span class="mb-3 inline-block border-b border-current pb-1 font-serif-jp text-lg leading-none text-[#6e8a6b] xl:hidden" aria-hidden="true">05</span>
+                    <div class="flex items-center gap-4 xl:gap-[2cqw]">
+                        <span class="relative inline-flex shrink-0 text-[2rem] leading-none text-[#303c48] xl:text-[4.2cqw]" aria-hidden="true">
+                            <i class="fa-regular fa-window-maximize"></i>
+                            <span class="absolute -bottom-[0.3em] -right-[0.7em] flex h-[1.7em] w-[1.7em] items-center justify-center rounded-full bg-[#6e8a6b] text-[0.34em] text-white ring-2 ring-white"><i class="fa-solid fa-magnifying-glass"></i></span>
+                        </span>
+                        <h3 class="break-keep font-serif-jp text-lg font-bold leading-snug text-[#1f2733] xl:text-[max(15px,1.4cqw)]">犬舎名・猫舎名で<wbr>検索しても<wbr>出てこない</h3>
                     </div>
-                    <div>
-                        <h3 class="font-bold text-slate-800 mb-1">SNSで認知はあるのに受け皿がない</h3>
-                        <p class="text-sm text-slate-500">フォロワーは増えても、信頼できる問い合わせ先がポータルしかない。</p>
-                    </div>
-                </div>
-                <div class="flex items-start gap-4 bg-white p-5 rounded-xl border border-slate-100">
-                    <div class="flex-shrink-0 w-10 h-10 bg-red-50 rounded-full flex items-center justify-center">
-                        <i class="fa-solid fa-heart-crack text-red-400"></i>
-                    </div>
-                    <div>
-                        <h3 class="font-bold text-slate-800 mb-1">こだわりや想いが伝わらない</h3>
-                        <p class="text-sm text-slate-500">ポータルでは横並び表示。飼育環境や健康管理のこだわりが埋もれてしまう。</p>
-                    </div>
-                </div>
-                <div class="flex items-start gap-4 bg-white p-5 rounded-xl border border-slate-100 md:col-span-2 md:max-w-md md:mx-auto">
-                    <div class="flex-shrink-0 w-10 h-10 bg-red-50 rounded-full flex items-center justify-center">
-                        <i class="fa-solid fa-magnifying-glass text-red-400"></i>
-                    </div>
-                    <div>
-                        <h3 class="font-bold text-slate-800 mb-1">犬舎名・猫舎名で検索しても出てこない</h3>
-                        <p class="text-sm text-slate-500">指名検索されてもHPがなく、比較サイトに戻られてしまう。</p>
-                    </div>
-                </div>
-            </div>
+                    <p class="mt-3 text-sm leading-relaxed text-[#6b7079] xl:mt-[1.2cqw] xl:text-[max(12px,0.95cqw)]">指名検索されてもHPがなく、比較サイトに戻られてしまう。</p>
+                </li>
+            </ul>
 
-            <div class="mt-12 text-center">
-                <p class="text-lg md:text-xl font-bold text-slate-800 mb-6">
-                    1つでも当てはまる方は、ぜひ<span class="text-teal-500">Breeders Flow</span>にご相談ください
+            <div class="relative z-10 mt-12 text-center xl:absolute xl:inset-x-0 xl:top-[81%] xl:mt-0">
+                <p class="flex items-center justify-center gap-3 text-sm tracking-widest text-[#3a4048] xl:gap-[0.8cqw] xl:text-[max(13px,1.1cqw)]">
+                    <span class="h-4 w-px -rotate-[30deg] bg-current xl:h-[1.3cqw]" aria-hidden="true"></span>1つでも当てはまる方は、<span class="h-4 w-px rotate-[30deg] bg-current xl:h-[1.3cqw]" aria-hidden="true"></span>
                 </p>
-                <a href="https://lin.ee/zsve441" class="inline-block bg-green-500 hover:bg-green-600 text-white rounded-full px-8 py-3 font-bold transition shadow-lg hover:shadow-xl">
-                    <i class="fa-brands fa-line mr-2"></i>LINEで無料相談する
+                <p class="mt-1 font-serif-jp text-2xl font-bold leading-snug text-[#1f2733] sm:text-3xl xl:mt-[0.3cqw] xl:text-[2.3cqw]">
+                    ぜひ<span class="text-[#486b4c]">Breeders Flow</span>に<br class="sm:hidden">ご相談ください
+                </p>
+                <a href="https://lin.ee/zsve441" class="group relative mt-6 inline-flex items-center justify-center gap-3 rounded-full bg-[#486b4c] py-4 pl-10 pr-14 font-bold tracking-wider text-white shadow-lg shadow-[#486b4c]/25 transition-all hover:-translate-y-0.5 hover:bg-[#3c5b40] hover:shadow-xl xl:mt-[1.4cqw] xl:h-[4cqw] xl:w-[27cqw] xl:gap-[0.8cqw] xl:p-0 xl:text-[max(14px,1.2cqw)]">
+                    <i class="fa-brands fa-line text-xl xl:text-[1.6cqw]"></i>LINEで無料相談する
+                    <i class="fa-solid fa-arrow-right-long absolute right-6 transition-transform group-hover:translate-x-1 xl:right-[2cqw]"></i>
                 </a>
             </div>
         </div>
+
+        <p class="pointer-events-none absolute left-[84%] top-[91.4%] hidden font-serif-jp text-[0.72cqw] leading-[1.9] tracking-[0.25em] text-[#8a8f96] xl:block" aria-hidden="true">
+            BETTER BREEDING<span class="ml-[0.8cqw] inline-block h-px w-[3.5cqw] bg-current align-middle"></span><br>A BRIGHTER TOMORROW
+        </p>
     </section>
 
     <!-- 3. What Changes - Breeders Flowで変わること -->
