@@ -5,53 +5,69 @@ description: "LINEでかんたん更新。ポータルサイトに頼らない�
 ---
 
     <!-- 1. Hero Section -->
-    <section class="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden">
-        <!-- 背景画像 -->
-        <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('/image/FV-optimized.jpg');"></div>
-        <!-- 半透明オーバーレイ -->
-        <div class="absolute inset-0 bg-white/70 backdrop-blur-[2px]"></div>
-        <!-- コンテンツ -->
-        <div class="relative z-10 max-w-4xl mx-auto px-4 text-center">
-            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-teal-100 text-teal-700 text-sm font-bold mb-8">
-                <span class="w-2 h-2 bg-teal-500 rounded-full animate-pulse"></span>
-                ブリーダー専用HPサービス
+    <section class="relative mt-20 flex flex-col overflow-hidden bg-[#f8f5f0] xl:min-h-[51.5vw] xl:flex-row xl:items-start">
+        <!-- ビジュアル（SP・タブレット: テキストの下 / PC: 背景として全面表示） -->
+        <div class="relative order-2 aspect-[6/5] [container-type:size] sm:aspect-[3/2] lg:aspect-[2/1] xl:absolute xl:inset-0 xl:aspect-auto">
+            <!-- 画像比率を保ったまま右寄せでカバー表示（バッジが画像と一緒に動く） -->
+            <div class="absolute right-0 top-1/2 aspect-[1672/861] w-[max(100cqw,194.2cqh)] -translate-y-1/2">
+                <img src="/image/fv-bg.jpg" alt="Breeders Flowで作るホームページのイメージ（PC・スマホ・Google検索結果）" width="1672" height="861" fetchpriority="high" class="absolute inset-0 h-full w-full">
+                <span class="absolute left-[46.6%] top-[41.8%] hidden aspect-square w-[clamp(72px,6.9cqw,132px)] -translate-x-1/2 -translate-y-1/2 -rotate-12 flex-col items-center justify-center rounded-full bg-[#1f4e3d] text-[clamp(10px,1.05cqw,19px)] font-bold leading-snug text-white shadow-lg sm:flex">
+                    <span>LINEで</span><span>かんたん更新</span>
+                </span>
             </div>
-            <h1 class="font-serif-jp text-4xl md:text-5xl lg:text-6xl font-black leading-tight text-slate-900 mb-6 tracking-tight">
-                あなたのこだわりが、<br><span class="text-teal-600">"ここで迎えたい"</span><br class="md:hidden">に変わる。
+            <div class="absolute inset-x-0 top-0 h-16 bg-gradient-to-b from-[#f8f5f0] to-transparent xl:hidden"></div>
+            <div class="absolute inset-y-0 left-0 hidden w-1/2 bg-gradient-to-r from-[#f8f5f0]/80 via-[#f8f5f0]/40 to-transparent xl:block"></div>
+        </div>
+
+        <!-- テキスト -->
+        <div class="relative z-10 order-1 mx-auto w-full max-w-2xl px-5 pb-8 pt-10 sm:px-6 sm:pt-14 xl:mx-0 xl:ml-[5%] xl:w-[44%] xl:max-w-none xl:px-0 xl:pb-[3vw] xl:pt-[4.8vw]">
+            <p class="mb-4 flex items-center gap-3 text-sm font-medium tracking-[0.2em] text-[#a8844e] sm:text-base xl:mb-[1.5vw] xl:gap-[1vw] xl:text-[1.2vw]">
+                ブリーダー専用HPサービス
+                <span class="h-px w-12 bg-[#c9a978] xl:w-[3.2vw]"></span>
+            </p>
+            <h1 class="mb-5 font-serif-jp text-[2rem] font-medium leading-[1.4] tracking-tight text-[#22302a] sm:whitespace-nowrap sm:text-[2.75rem] xl:mb-[1.8vw] xl:text-[3.2vw]">
+                あなた<span class="text-[0.85em]">の</span>こだわり<span class="text-[0.85em]">が</span>、<br><span class="text-[#1f4e3d]">"ここで迎えたい"</span><br class="sm:hidden">に変わる。
             </h1>
-            <p class="text-lg md:text-xl text-slate-600 leading-relaxed mb-10">
-                LINEで更新するだけで、あなた専用のホームページが完成。<br class="hidden md:block">
+            <p class="mb-7 text-[15px] leading-relaxed tracking-wide text-slate-600 sm:text-lg xl:mb-[2.2vw] xl:text-[1.2vw] xl:leading-[1.75]">
+                LINEで更新するだけで、あなた専用のホームページが完成。<br class="hidden sm:block">
                 指名検索にも強い自社HPで、想いで選ばれるブリーダーへ。
             </p>
 
             <!-- Trust Badges -->
-            <div class="flex flex-wrap justify-center gap-4 md:gap-6 mb-10">
-                <div class="flex items-center gap-2 bg-red-50 rounded-full px-5 py-2.5 shadow-sm border border-red-200">
-                    <i class="fa-solid fa-fire text-red-500"></i>
-                    <span class="text-sm font-bold text-slate-700">初期費用 <span class="line-through text-slate-400">50,000円</span> → <span class="text-red-500 text-lg font-extrabold">0</span>円</span>
-                </div>
-                <div class="flex items-center gap-2 bg-white rounded-full px-5 py-2.5 shadow-sm border border-slate-100">
-                    <i class="fa-brands fa-line text-[#06C755]"></i>
-                    <span class="text-sm font-bold text-slate-700"><span class="text-teal-600">LINE & Web</span>で更新</span>
-                </div>
-                <div class="flex items-center gap-2 bg-white rounded-full px-5 py-2.5 shadow-sm border border-slate-100">
-                    <i class="fa-solid fa-magnifying-glass text-teal-500"></i>
-                    <span class="text-sm font-bold text-slate-700">SEO対策 <span class="text-teal-600">標準搭載</span></span>
-                </div>
-            </div>
+            <ul class="mb-7 grid grid-cols-3 gap-2 sm:grid-cols-[1.2fr_1fr_1fr] sm:gap-3 xl:mb-[2vw] xl:w-[38vw] xl:gap-[0.75vw]">
+                <li class="flex flex-col items-center gap-1.5 rounded-2xl border border-[#ece3d3] bg-white/80 px-1.5 py-3 text-center shadow-sm backdrop-blur-sm sm:flex-row sm:gap-3 sm:px-4 sm:text-left xl:gap-[0.8vw] xl:rounded-[1.2vw] xl:px-[1.1vw] xl:py-[1vw]">
+                    <i class="fa-solid fa-coins text-xl text-[#a8844e] sm:text-2xl xl:text-[1.8vw]"></i>
+                    <span class="text-xs leading-snug text-slate-700 sm:text-[13px] xl:text-[0.92vw]">初期費用<br><span class="line-through decoration-slate-400">50,000円</span><br class="sm:hidden"> → <span class="font-serif-jp text-lg font-bold leading-none text-[#1f4e3d] xl:text-[1.6vw]">0</span>円</span>
+                </li>
+                <li class="flex flex-col items-center gap-1.5 rounded-2xl border border-[#ece3d3] bg-white/80 px-1.5 py-3 text-center shadow-sm backdrop-blur-sm sm:flex-row sm:gap-3 sm:px-4 sm:text-left xl:gap-[0.8vw] xl:rounded-[1.2vw] xl:px-[1.1vw] xl:py-[1vw]">
+                    <i class="fa-solid fa-comment text-xl text-[#1f4e3d] sm:text-2xl xl:text-[1.8vw]"></i>
+                    <span class="text-xs leading-snug text-slate-700 sm:text-[13px] xl:text-[0.92vw]">LINE &amp; Webで<br>更新</span>
+                </li>
+                <li class="flex flex-col items-center gap-1.5 rounded-2xl border border-[#ece3d3] bg-white/80 px-1.5 py-3 text-center shadow-sm backdrop-blur-sm sm:flex-row sm:gap-3 sm:px-4 sm:text-left xl:gap-[0.8vw] xl:rounded-[1.2vw] xl:px-[1.1vw] xl:py-[1vw]">
+                    <i class="fa-solid fa-chart-simple text-xl text-[#a8844e] sm:text-2xl xl:text-[1.8vw]"></i>
+                    <span class="text-xs leading-snug text-slate-700 sm:text-[13px] xl:text-[0.92vw]">SEO対策<br>標準搭載</span>
+                </li>
+            </ul>
 
             <!-- CTA Buttons -->
-            <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="/contact/" class="px-8 py-4 bg-teal-500 hover:bg-teal-600 text-white font-bold text-lg rounded-full shadow-xl hover:shadow-2xl transition-all transform hover:-translate-y-1 text-center">
-                    無料で相談する
-                </a>
-                <a href="/demo/" class="px-8 py-4 bg-white text-slate-700 font-bold text-lg rounded-full border-2 border-slate-200 hover:border-teal-200 hover:bg-teal-50 transition-colors text-center">
-                    <i class="fa-solid fa-bolt mr-1 text-teal-500"></i>3分でデモ体験
-                </a>
+            <div class="sm:w-fit">
+                <div class="flex flex-col gap-3 sm:flex-row xl:gap-[0.8vw]">
+                    <a href="/contact/" class="group relative flex items-center justify-center gap-3 whitespace-nowrap rounded-full border border-transparent bg-[#1f4e3d] px-10 py-4 text-lg font-bold tracking-wider text-white shadow-lg shadow-[#1f4e3d]/25 transition-all hover:-translate-y-0.5 hover:bg-[#173b2e] hover:shadow-xl sm:w-[17rem] xl:h-[4.2vw] xl:w-[19.7vw] xl:gap-[0.9vw] xl:px-[2vw] xl:py-0 xl:text-[1.25vw]">
+                        <i class="fa-regular fa-envelope text-xl xl:text-[1.5vw]"></i>無料で相談する
+                        <i class="fa-solid fa-chevron-right absolute right-6 text-sm transition-transform group-hover:translate-x-1 xl:right-[1.6vw] xl:text-[0.85vw]"></i>
+                    </a>
+                    <a href="/demo/" class="group relative flex items-center justify-center gap-3 whitespace-nowrap rounded-full border border-[#c9a978] bg-white/85 px-10 py-4 text-lg font-bold tracking-wider text-slate-700 shadow-sm transition-all hover:-translate-y-0.5 hover:bg-white hover:shadow-md sm:w-[17rem] xl:h-[4.2vw] xl:w-[16.9vw] xl:gap-[0.9vw] xl:px-[2vw] xl:py-0 xl:text-[1.25vw]">
+                        <i class="fa-solid fa-circle-play text-2xl text-[#a8844e] xl:text-[1.7vw]"></i><span><span class="text-[#a8844e]">3分</span>でデモ体験</span>
+                        <i class="fa-solid fa-chevron-right absolute right-6 text-sm text-slate-400 transition-transform group-hover:translate-x-1 xl:right-[1.6vw] xl:text-[0.85vw]"></i>
+                    </a>
+                </div>
+                <p class="mt-5 flex items-center justify-center gap-2.5 text-[13px] font-bold tracking-wide text-[#22302a] sm:text-sm xl:mt-[1.5vw] xl:gap-[0.8vw] xl:text-[0.95vw]">
+                    <span class="hidden h-5 w-px -rotate-[30deg] bg-slate-500 sm:block xl:h-[1.4vw]" aria-hidden="true"></span>
+                    <i class="fa-solid fa-bullhorn text-[#a8844e]"></i>
+                    <span class="bg-[linear-gradient(transparent_62%,#efdfc0_62%)]">毎月5社限定！初期費用無料キャンペーン実施中</span>
+                    <span class="hidden h-5 w-px rotate-[30deg] bg-slate-500 sm:block xl:h-[1.4vw]" aria-hidden="true"></span>
+                </p>
             </div>
-            <p class="text-sm text-red-500 font-bold mt-4">
-                <i class="fa-solid fa-fire mr-1"></i>毎月5社限定！初期費用無料キャンペーン実施中
-            </p>
         </div>
     </section>
 
